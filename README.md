@@ -177,6 +177,14 @@ Open `http://localhost:5173` in your browser.
 ### Global Top-10 Leaderboard
 ![MiniBonk 2D Global Leaderboard](./screenshots/leaderboard.png)
 
+### Gameplay Demo Video
+
+
+https://github.com/user-attachments/assets/88715a59-5a58-45e5-b327-22dc7dad244f
+
+
+
+
 ---
 
 ## 8. AI Development Experience (CodeZero / Code0)
@@ -207,6 +215,7 @@ For the full session write-up and 14-point API smoke-test checklist, see **[`doc
 - **Future Improvements:**
   - Add `express-rate-limit` and optional signed run tokens to protect the public leaderboard endpoint.
   - Add mobile virtual joystick controls and responsive touch buttons.
+    
   - Add weapon evolution synergies and additional enemy/boss archetypes.
   - Add automated Playwright end-to-end tests in CI.
 
