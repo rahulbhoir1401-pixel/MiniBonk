@@ -1,4 +1,4 @@
-# MegaBonk 2D: Cartoon Survivor *(~Educational Demo~)*
+# MiniBonk 2D: Cartoon Survivor *(~Educational Demo~)*
 
 A fast-paced, punchy **MERN stack** (`MongoDB`, `Express.js`, `React.js`, `Node.js`) **2D top-down cartoon auto-shooter / survivor-like arena game** inspired by *Megabonk*'s core loop. Built as a Software Developer Intern Technical Assessment submission for **Frigga Cloud Labs**.
 
@@ -8,7 +8,7 @@ Every character, enemy, projectile, orbiting hammer, shockwave ring, and floatin
 
 ## 1. Project Name and Description
 
-**Project Name:** MegaBonk 2D: Cartoon Survivor (`~Educational Demo~`)  
+**Project Name:** MiniBonk 2D: Cartoon Survivor (`~Educational Demo~`)  
 **Goal:** Deliver a polished, zero-error full-stack MERN game showcasing clean Express MVC architecture, Mongoose schema validation, REST API persistence with automatic in-memory fallback, a 60fps Canvas simulation decoupled from React state, selectable multi-part cartoon heroes, and custom audio polish.
 
 ---
