@@ -1,5 +1,5 @@
 // Shared tuning constants, selectable character definitions, and enemy archetypes
-// for MegaBonk 2D: Cartoon Survivor.
+// for MiniBonk 2D: Cartoon Survivor.
 
 export const PALETTE = {
   outline: '#1e1b2e',

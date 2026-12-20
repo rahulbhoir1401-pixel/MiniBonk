@@ -214,7 +214,7 @@ export default function App() {
           <div className="menu-card menu-card-wide">
             <div className="menu-pill">MERN • HTML5 Canvas • Web Audio</div>
             <h1 className="game-title">
-              MegaBonk <span>2D</span>
+              MiniBonk <span>2D</span>
             </h1>
             <p className="game-subtitle">Pick your cartoon hero & survive the bonk swarm!</p>
 

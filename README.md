@@ -56,7 +56,7 @@ All 3 heroes share dynamic **facial emotions**: *Happy / Idle*, *Focused* (movin
 
 ## 4. Application Architecture
 
-![MegaBonk 2D MERN + Canvas Architecture](./screenshots/architecture.svg)
+![MiniBonk 2D MERN + Canvas Architecture](./screenshots/architecture.svg)
 
 ### Folder Structure
 ```text
@@ -169,13 +169,13 @@ Open `http://localhost:5173` in your browser.
 ## 7. Screenshots & Demo
 
 ### Active Cartoon Arena Gameplay
-![MegaBonk 2D Gameplay](./screenshots/gameplay.png)
+![MiniBonk 2D Gameplay](./screenshots/gameplay.png)
 
 ### Level-Up 3-Card Upgrade Picker
-![MegaBonk 2D Level-Up Upgrade Modal](./screenshots/levelup.png)
+![MiniBonk 2D Level-Up Upgrade Modal](./screenshots/levelup.png)
 
 ### Global Top-10 Leaderboard
-![MegaBonk 2D Global Leaderboard](./screenshots/leaderboard.png)
+![MiniBonk 2D Global Leaderboard](./screenshots/leaderboard.png)
 
 ---
 

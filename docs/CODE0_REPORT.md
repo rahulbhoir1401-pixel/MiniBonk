@@ -1,4 +1,4 @@
-# CodeZero (Code0) Usage Report — MegaBonk 2D: Cartoon Survivor
+# CodeZero (Code0) Usage Report — MiniBonk 2D: Cartoon Survivor
 
 **Tool Used:** [CodeZero AI IDE (`frigga.code0`)](https://marketplace.visualstudio.com/items?itemName=frigga.code0) VS Code Extension (connected via OpenRouter free tier)  
 **Repository Inspected:** `C:\Users\Asus\Downloads\Antigravity\Minibonk`  
